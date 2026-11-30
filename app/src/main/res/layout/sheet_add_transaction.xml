@@ -33,7 +33,7 @@
 
             <Button
                 android:id="@+id/btnIncome"
-                style="@style/Widget.Material3.Button.SegmentedButton"
+                style="?attr/materialButtonOutlinedStyle"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -41,7 +41,7 @@
 
             <Button
                 android:id="@+id/btnExpense"
-                style="@style/Widget.Material3.Button.SegmentedButton"
+                style="?attr/materialButtonOutlinedStyle"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
